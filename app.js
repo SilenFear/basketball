@@ -36,7 +36,7 @@ function matchCard(match) {
     <h3>${match.stage === 'final' ? '決賽' : `第 ${safe(match.order)} 場`} · ${safe(COURTS[match.court] ?? '')}</h3>
     ${scoreboard(data, match)}${scoreTable(data, match)}
     ${match.status === 'finished' && winner ? `<p>勝方：${safe(teamName(data, match[winner]))}</p>` : ''}
-    ${match.status === 'live' ? `<a href="?match=${encodeURIComponent(match.id)}">開啟單場大字模式</a>` : ''}
+    ${match.status === 'live' && !gameId ? `<a href="?match=${encodeURIComponent(match.id)}">開啟單場大字模式</a>` : ''}
   </article>`;
 }
 
