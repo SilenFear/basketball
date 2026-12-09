@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>景文籃球盃｜即時計分</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="./index.html"><span class="ball" aria-hidden="true">◉</span><span id="event-title">景文籃球盃</span></a>
+      <div class="telemetry"><span id="connection" class="connection" data-online="false" role="status">離線</span><span id="updated">等待資料更新</span></div>
+    </div>
+    <div id="offline" class="offline" hidden>目前離線，保留的比分可能並非最新。</div>
+  </header>
+  <main class="shell">
+    <nav id="tabs" class="tabs" aria-label="觀眾頁分頁">
+      <a href="#home">首頁</a><a href="#schedule">賽程</a><a href="#courts">場地</a>
+      <a href="#live">即時分數</a><a href="#results">成績</a><a href="#standings">排名</a><a href="#search">查詢</a>
+    </nav>
+    <p id="notice" class="notice" role="status" hidden></p>
+    <section id="view"></section>
+  </main>
+  <footer class="shell">資通四勤 121271020 周柏睿 <span aria-hidden="true">·</span> <a href="https://github.com/SilenFear/basketball">原始碼</a> <span aria-hidden="true">·</span> v2</footer>
+</body>
+</html>

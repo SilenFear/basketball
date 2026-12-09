@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>景文籃球盃｜計分台</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./score.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="./index.html"><span class="ball" aria-hidden="true">◉</span><span id="event-title">景文籃球盃</span></a>
+      <div class="telemetry"><span id="connection" class="connection" data-online="false" role="status">離線</span><span id="updated">等待資料更新</span></div>
+    </div>
+    <div id="offline" class="offline" hidden>目前離線，計分操作已暫停。</div>
+  </header>
+  <main class="shell scorer">
+    <p id="feedback" class="notice" role="status" hidden></p>
+    <section class="panel login" id="login-panel">
+      <h1>計分台登入</h1>
+      <form id="login">
+        <label>電子郵件<input name="email" type="email" autocomplete="username" required></label>
+        <label>密碼<input name="password" type="password" autocomplete="current-password" required></label>
+        <button type="submit" id="sign-in" class="primary" disabled>登入</button>
+      </form>
+    </section>
+    <section id="operator" hidden>
+      <div class="section-head">
+        <h1>計分台</h1>
+        <button type="button" id="sign-out">登出</button>
+      </div>
+      <div id="desk"></div>
+    </section>
+  </main>
+  <footer class="shell">資通四勤 121271020 周柏睿 <span aria-hidden="true">·</span> <a href="https://github.com/SilenFear/basketball">原始碼</a> <span aria-hidden="true">·</span> v2</footer>
+</body>
+</html>
